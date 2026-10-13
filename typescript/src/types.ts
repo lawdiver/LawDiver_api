@@ -20,7 +20,8 @@ export interface Jurisdiction {
 /**
  * `boolean` is strict Terms and Connectors. `keyword` is the old name and runs
  * the same search. Pin boolean when every hit must satisfy AND / & / OR / NOT /
- * % / "phrase" / ! / * / /s (25 words) / /p (80 words) / w/N.
+ * BUT NOT / % / "phrase" / ! / * / /s (25 words) / /p (80 words) / w/N.
+ * NOT, BUT NOT, and % are one exclusion.
  */
 export type SearchType =
   | "auto"

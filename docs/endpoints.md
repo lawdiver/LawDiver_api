@@ -29,7 +29,7 @@ Searches the opinion corpus. **Jurisdiction is required.**
 
 | Field | Required | Notes |
 | --- | --- | --- |
-| `query` | yes | Citation, case name, issue description, or a boolean query (`AND`, `&`, `OR`, `NOT`, `%`, `"phrase"`, `!`, `*`, `/s`, `/p`, `w/N`) |
+| `query` | yes | Citation, case name, issue description, or a boolean query (`AND`, `&`, `OR`, `NOT`, `BUT NOT`, `%`, `"phrase"`, `!`, `*`, `/s`, `/p`, `w/N`). `NOT`, `BUT NOT`, and `%` are one exclusion |
 | `jurisdiction` | yes | See jurisdiction table below |
 | `searchType` | no | `auto` (default), `citation`, `case_name`, `boolean`, `semantic`, `hybrid`. `keyword` is accepted and runs `boolean` |
 | `limit` | no | 1-200, default 10; capped by account `maxCasesPerSearch` |
@@ -44,7 +44,7 @@ Searches the opinion corpus. **Jurisdiction is required.**
 
 **Result highlights:** each hit may include `bluebookCitation`, `parallelCitations`, and `opinionType` in addition to `citation` / `caseName` / `goodLaw`. Under `auto`, a row kept only because nothing satisfied the connectors is flagged `connectorMatch: false`. A boolean pin does not keep those rows.
 
-**Boolean search.** Connectors work in any `searchType`. Under `auto` they are uppercase. Under `searchType: "boolean"`, lowercase `and` / `or` / `not` are connectors too, every term is required, and an empty page stays empty. The grammar is `AND` or `&` (a space is also AND), `OR`, `NOT` or `%`, `"phrase"`, a trailing `!` (root expander), `*` (exactly one character, not truncation), `/s` and `w/s` (within 25 words), `/p`, `w/p`, and `/seg` (within 80 words), `w/N` or `/N`, `+s` / `+p` / `+N` (same window, left term first), parentheses, and `field:term` (`case_name`, `syllabus`, `headnotes`, `holdings`, `body`). `/s` and `/p` are word windows, not real sentence or paragraph tests: many opinions are PDFs converted to text, and citation periods plus missing line breaks make those boundaries unreliable. Pin `boolean` to keep semantic and case-name hits out. `keyword` is the previous name and runs this same search. `searchInfo.booleanOperatorsDetected` is true when the parser saw connectors. Full rules: [lawdiver.com/docs/search-connectors](https://lawdiver.com/docs/search-connectors).
+**Boolean search.** Connectors work in any `searchType`. Under `auto` they are uppercase. Under `searchType: "boolean"`, lowercase `and` / `or` / `not` / `but` are connectors too, every term is required, and an empty page stays empty. The grammar is `AND` or `&` (a space is also AND), `OR`, `NOT`, `BUT NOT`, or `%` (one exclusion), `"phrase"`, a trailing `!` (root expander), `*` (exactly one character, not truncation), `/s` and `w/s` (within 25 words), `/p`, `w/p`, and `/seg` (within 80 words), `w/N` or `/N`, `+s` / `+p` / `+N` (same window, left term first), parentheses, and `field:term` (`case_name`, `syllabus`, `headnotes`, `holdings`, `body`). The exclusion applies to the next term, phrase, or group, so `immunity BUT NOT prisoner AND damages` still requires damages. `/s` and `/p` are word windows, not real sentence or paragraph tests: many opinions are PDFs converted to text, and citation periods plus missing line breaks make those boundaries unreliable. Pin `boolean` to keep semantic and case-name hits out. `keyword` is the previous name and runs this same search. `searchInfo.booleanOperatorsDetected` is true when the parser saw connectors. Full rules: [lawdiver.com/docs/search-connectors](https://lawdiver.com/docs/search-connectors).
 
 ```json
 {

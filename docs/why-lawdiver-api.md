@@ -40,7 +40,7 @@ Present candidates to a human (or an explicit product policy). Confidence reache
 
 `POST /search` **requires** jurisdiction -- Florida counsel rarely wants an unscoped national crawl. Eight scopes cover state-only, state+federal, circuits, districts, Supreme Court, and "everything" when you truly need it. Call `GET /jurisdictions` instead of hard-coding codes.
 
-Four engines + a router that plans (citation, name, boolean with `AND` / `OR` / `NOT`, `/s` = 25 words, `/p` = 80 words, `w/n`, semantic, hybrid, or `auto`). `searchType: "boolean"` is the strict Terms and Connectors pin. `keyword` is the old name and runs the same search. Pinning is honest: drop an engine for want of input rather than return a mysterious empty set.
+Four engines + a router that plans (citation, name, boolean with `AND` / `OR` / `NOT` / `BUT NOT` / `%`, `/s` = 25 words, `/p` = 80 words, `w/n`, semantic, hybrid, or `auto`). `NOT`, `BUT NOT`, and `%` are one exclusion. `searchType: "boolean"` is the strict Terms and Connectors pin. `keyword` is the old name and runs the same search. Pinning is honest: drop an engine for want of input rather than return a mysterious empty set.
 
 ### One call for agent loops
 

@@ -45,7 +45,7 @@ See: `05-agent-search` examples.
 
 ## Recipe B2 -- Boolean (terms and connectors)
 
-Pin `searchType: "boolean"` when every hit must satisfy the expression. On that pin, lowercase `and` / `or` / `not` are connectors, every term is required, and an empty page stays empty. `/s` is within 25 words and `/p` is within 80 words, because many opinions are PDFs converted to text. `keyword` is accepted and runs the same search. `searchInfo.booleanOperatorsDetected` confirms the parser saw connectors. Same call from the TypeScript and Python clients (`searchType` / `searchType=`).
+Pin `searchType: "boolean"` when every hit must satisfy the expression. On that pin, lowercase `and` / `or` / `not` / `but` are connectors, every term is required, and an empty page stays empty. `NOT`, `BUT NOT`, and `%` are one exclusion. `/s` is within 25 words and `/p` is within 80 words, because many opinions are PDFs converted to text. `keyword` is accepted and runs the same search. `searchInfo.booleanOperatorsDetected` confirms the parser saw connectors. Same call from the TypeScript and Python clients (`searchType` / `searchType=`).
 
 ```json
 {

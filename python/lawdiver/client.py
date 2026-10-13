@@ -106,9 +106,10 @@ class LawDiverClient:
         """POST /search.
 
         Pass searchType="boolean" for a strict terms-and-connectors query:
-        AND, &, OR, NOT, %, "phrase", ! (root expander), * (one character),
-        /s (25 words), /p (80 words), w/N. On that pin, lowercase and/or/not
-        are connectors and every term is required. keyword is accepted and runs
+        AND, &, OR, NOT, BUT NOT, %, "phrase", ! (root expander), * (one character),
+        /s (25 words), /p (80 words), w/N. NOT, BUT NOT, and % are one exclusion.
+        On that pin, lowercase and/or/not/but are connectors and every term is
+        required. keyword is accepted and runs
         the same search. Connectors are also honored under searchType="auto"
         (uppercase only). searchInfo.booleanOperatorsDetected is true when the
         parser saw connectors.
