@@ -64,7 +64,7 @@ function resolveApiKey(): string {
     process.env.LAWTOOLS_API_KEY?.trim();
   if (!key) {
     throw new Error(
-      "Missing API key. Set LAWDIVER_API_KEY (or LAWTOOLS_API_KEY) in the environment or a .env file. Create a key at https://lawdiver.com/account/api-keys",
+      "Missing API key. Set LAWDIVER_API_KEY (or LAWTOOLS_API_KEY) in the environment or a .env file. Create a key at https://lawdiver.com/account?tab=api-keys",
     );
   }
   return key;

@@ -26,7 +26,7 @@ LawDiver opens the same stack our own products run on:
 
 It is a versioned REST API, authenticated with an API key.
 
-> Get a key at [Account -> API keys](https://lawdiver.com/account/api-keys) after signup. Call from your backend only -- never ship keys in browser or mobile bundles.
+> Get a key at [Account -> API keys](https://lawdiver.com/account?tab=api-keys) after signup. Call from your backend only -- never ship keys in browser or mobile bundles.
 
 ---
 
@@ -105,7 +105,7 @@ A legal AI product's reputation is not lost on a mediocre answer. It is lost the
 
 ## CaseDiver and the broader platform
 
-[**CaseDiver**](https://lawdiver.com/casediver) is the public research UI over the same corpus: search 10M+ opinions, read full text, download PDFs -- no login for core search. Beyond that, LawDiver offers **CiteDiver**, **StatDiver**, **MCP** (same key as REST), and bulk/data products.
+[**CaseDiver**](https://lawdiver.com/caselaw) is the public research UI over the same corpus: search 10M+ opinions, read full text, download PDFs -- no login for core search. Beyond that, LawDiver offers **CiteDiver**, **StatDiver**, **MCP** (same key as REST), and bulk/data products.
 
 > LawDiver is offered to users located in the United States. It is **not legal advice**. Westlaw and Lexis are trademarks of their respective owners; LawDiver is not affiliated with, endorsed by, or sponsored by either.
 

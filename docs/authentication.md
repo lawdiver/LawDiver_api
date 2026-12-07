@@ -54,7 +54,7 @@ Do **not** inject spoofed `CF-Connecting-IP` (or related) headers -- those yield
 ## Obtaining and rotating keys
 
 1. Sign up and verify email on [lawdiver.com](https://lawdiver.com).
-2. Create keys at [Account -> API keys](https://lawdiver.com/account/api-keys).
+2. Create keys at [Account -> API keys](https://lawdiver.com/account?tab=api-keys).
 3. Copy the key at creation time -- it cannot be re-displayed (only a hash is stored).
 4. Revoke compromised or lost keys immediately; create a replacement.
 5. Revocation applies on the **next** request.

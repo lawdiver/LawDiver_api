@@ -1,6 +1,6 @@
 # Why the LawDiver API
 
-If you are shipping legal research features, cite hygiene, or grounded legal AI, most opinion APIs fall into one of three traps: thin scrapes, silent citation rewriting, or search that ignores how lawyers actually scope authority. LawDiver's [public API](https://lawdiver.com/products/api) is designed to avoid those traps -- the same retrieval and citation stack that powers [CaseDiver](https://lawdiver.com/casediver), exposed as versioned REST.
+If you are shipping legal research features, cite hygiene, or grounded legal AI, most opinion APIs fall into one of three traps: thin scrapes, silent citation rewriting, or search that ignores how lawyers actually scope authority. LawDiver's [public API](https://lawdiver.com/products/api) is designed to avoid those traps -- the same retrieval and citation stack that powers [CaseDiver](https://lawdiver.com/caselaw), exposed as versioned REST.
 
 Field reference: [lawdiver.com/docs/api](https://lawdiver.com/docs/api).
 

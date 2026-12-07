@@ -14,7 +14,7 @@ The API is **plain REST**. TypeScript and Python folders in this repo are conven
 
 1. Sign up at [https://lawdiver.com](https://lawdiver.com).
 2. Verify your email (keys require a verified account).
-3. Visit [https://lawdiver.com/account/api-keys](https://lawdiver.com/account/api-keys).
+3. Visit [https://lawdiver.com/account?tab=api-keys](https://lawdiver.com/account?tab=api-keys).
 4. Create a key. Copy it immediately -- it is shown **once**. Only a SHA-256 hash is stored server-side.
 5. If you lose it, revoke and create a new key. Revocation takes effect on the next request.
 

@@ -1,6 +1,6 @@
 # LawDiver API -- Examples & Integration Guide
 
-> Full boolean and semantic legal search, case retrieval, and a cite checker that resolves and scores citations -- over **~10 million** U.S. federal and state opinions kept current around the clock. Same verified corpus as [CaseDiver](https://lawdiver.com/casediver). **No Westlaw contract required.**
+> Full boolean and semantic legal search, case retrieval, and a cite checker that resolves and scores citations -- over **~10 million** U.S. federal and state opinions kept current around the clock. Same verified corpus as [CaseDiver](https://lawdiver.com/caselaw). **No Westlaw contract required.**
 
 This repository is the official **examples pack** for the [LawDiver API](https://lawdiver.com/products/api): thin TypeScript and Python clients you **clone and copy**, cURL recipes, and docs so you can search cases, retrieve opinions, and cite-check briefs from your own apps and agents.
 
@@ -87,7 +87,7 @@ Full field-level reference: [docs/endpoints.md](./docs/endpoints.md) · Canonica
 ## Get an API key (5 minutes)
 
 1. **Sign up** at [lawdiver.com](https://lawdiver.com) and **verify your email**.
-2. Open **[Account -> API keys](https://lawdiver.com/account/api-keys)**.
+2. Open **[Account -> API keys](https://lawdiver.com/account?tab=api-keys)**.
 3. **Create a key**. It is shown **exactly once** (only a SHA-256 hash is stored -- it cannot be re-displayed).
 4. Store it as an environment variable on your **server**:
 
@@ -278,6 +278,6 @@ Examples in this repository are community-oriented integration samples. They are
 - [LawDiver home](https://lawdiver.com)
 - [API product](https://lawdiver.com/products/api)
 - [API documentation](https://lawdiver.com/docs/api)
-- [CaseDiver](https://lawdiver.com/casediver)
+- [CaseDiver](https://lawdiver.com/caselaw)
 - [Search connectors](https://lawdiver.com/docs/search-connectors)
-- [API keys](https://lawdiver.com/account/api-keys)
+- [API keys](https://lawdiver.com/account?tab=api-keys)

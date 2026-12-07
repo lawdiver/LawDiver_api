@@ -23,7 +23,7 @@ KEY="${LAWDIVER_API_KEY:-${LAWTOOLS_API_KEY:-}}"
 need_key() {
   if [[ -z "${KEY}" ]]; then
     echo "Set LAWDIVER_API_KEY (or LAWTOOLS_API_KEY) first." >&2
-    echo "Create a key at https://lawdiver.com/account/api-keys" >&2
+    echo "Create a key at https://lawdiver.com/account?tab=api-keys" >&2
     exit 1
   fi
 }

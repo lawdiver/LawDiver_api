@@ -35,7 +35,7 @@ def _resolve_api_key(explicit: Optional[str] = None) -> str:
     if not key:
         raise RuntimeError(
             "Missing API key. Set LAWDIVER_API_KEY (or LAWTOOLS_API_KEY). "
-            "Create a key at https://lawdiver.com/account/api-keys"
+            "Create a key at https://lawdiver.com/account?tab=api-keys"
         )
     return key
 
