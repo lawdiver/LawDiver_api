@@ -71,6 +71,7 @@ export interface ApiErrorBody {
 
 export interface GoodLawSummary {
   status: string;
+  badge?: string;
   negative: boolean;
   unknown: boolean;
   negativeTreatmentCount?: number;

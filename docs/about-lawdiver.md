@@ -80,7 +80,7 @@ On search, turn on `include.caseCard`, `include.opinionText`, and `include.goodL
 
 - Bad law is **flagged, not hidden** by default (`goodLawOnly` is opt-in)
 - Unpublished opinions are **hidden by default** (cannot be cited as precedent in most jurisdictions)
-- `goodLaw.unknown` means *not yet determined* -- never present silence as approval
+- Display `goodLaw.badge`. When the citation graph records no negative treatment, status is `no_negative_treatment` and the badge is `No negative treatment`. That is not an affirmative finding of Good Law.
 - Every response carries `requestId`; billable responses carry a `usage` block
 - `Idempotency-Key` on search, cite-check-cite, and retrieve so retries do not run the work twice
 - Stable `error.code` values; rate-limit headers and `Retry-After`

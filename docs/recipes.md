@@ -37,7 +37,7 @@ One round-trip for tool-using models. Keep `limit` small when `opinionText` is o
 }
 ```
 
-Surface `goodLaw.negative` loudly. Treat `goodLaw.unknown` as unknown -- never as a clean bill of health.
+Surface `goodLaw.negative` loudly. Display `goodLaw.badge`. When the citation graph records no negative treatment, the badge is `No negative treatment`, which is not an affirmative finding of Good Law.
 
 See: `05-agent-search` examples.
 

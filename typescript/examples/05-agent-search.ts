@@ -23,8 +23,8 @@ console.log("");
 for (const r of found.results) {
   if (r.goodLaw?.negative) {
     console.warn(`WARNING: BAD LAW · ${r.caseName} · ${r.goodLaw.status}`);
-  } else if (r.goodLaw?.unknown) {
-    console.warn(`? UNKNOWN treatment · ${r.caseName}`);
+  } else if (r.goodLaw?.badge) {
+    console.log(`  ${r.goodLaw.badge} · ${r.caseName}`);
   }
 
   const summary =

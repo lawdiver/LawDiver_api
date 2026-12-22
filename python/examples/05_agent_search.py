@@ -27,8 +27,8 @@ for r in found["results"]:
     gl = r.get("goodLaw") or {}
     if gl.get("negative"):
         print(f"WARNING: BAD LAW · {r.get('caseName')} · {gl.get('status')}")
-    elif gl.get("unknown"):
-        print(f"? UNKNOWN treatment · {r.get('caseName')}")
+    elif gl.get("badge"):
+        print(f"  {gl.get('badge')} · {r.get('caseName')}")
 
     card = r.get("caseCard") or {}
     summary = (card.get("summaryAi") or "(no case card yet)")[:160]

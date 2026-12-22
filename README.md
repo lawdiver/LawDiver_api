@@ -50,7 +50,7 @@ Clone it, set a key, run an example, then copy the pattern into your product. Pr
 - **Cite check built for legal AI** -- Resolves against a held corpus; returns Bluebook form and good-law. **`name_mismatch`** catches the classic hallucination (real reporter cite, wrong caption). **`likely_valid`** never silently "fixes" a cite.
 - **Whole-brief cite check** -- Upload PDF/DOCX -> async job -> report PDF with verdicts and exhibit pages; short forms bind correctly.
 - **Agent-ready search** -- One `POST /search` can return analysis cards, opinion excerpts, and good-law reports so LLM tools reason without a second hop.
-- **Honest defaults** -- Bad law is flagged, not hidden; unpublished opinions are excluded by default; `unknown` treatment is never sold as a clean bill of health.
+- **Honest defaults** -- Bad law is flagged, not hidden; unpublished opinions are excluded by default; a case with no recorded negative treatment is labeled `No negative treatment`, not Good Law.
 - **Production REST** -- Bearer auth, `requestId` on every response, idempotency keys on hot paths, rate-limit headers, usage ledger.
 - **Bulk upload** -- `POST /bulk` runs a file of calls, retries each one 3 times (timeouts and degraded searches are common when the API is busy), and returns one JSON document. When usage is low the file runs in parallel.
 - **Usage ledger** -- `GET /usage` shows volume by operation and your rate limits.
